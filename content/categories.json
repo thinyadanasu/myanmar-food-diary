@@ -1,0 +1,68 @@
+{
+  "categories": [
+    {
+      "id": "noodles",
+      "name": {
+        "en": "Noodles",
+        "my": "ခေါက်ဆွဲ"
+      },
+      "icon": "ramen_dining"
+    },
+    {
+      "id": "curries",
+      "name": {
+        "en": "Curries",
+        "my": "ဟင်း"
+      },
+      "icon": "soup_kitchen"
+    },
+    {
+      "id": "salads",
+      "name": {
+        "en": "Salads",
+        "my": "သုပ်"
+      },
+      "icon": "eco"
+    },
+    {
+      "id": "soups",
+      "name": {
+        "en": "Soups",
+        "my": "ဟင်းချို"
+      },
+      "icon": "local_cafe"
+    },
+    {
+      "id": "snacks",
+      "name": {
+        "en": "Snacks",
+        "my": "မုန့်"
+      },
+      "icon": "cookie"
+    },
+    {
+      "id": "desserts",
+      "name": {
+        "en": "Desserts",
+        "my": "အချိုပွဲ"
+      },
+      "icon": "icecream"
+    },
+    {
+      "id": "breakfast",
+      "name": {
+        "en": "Breakfast",
+        "my": "မနက်စာ"
+      },
+      "icon": "free_breakfast"
+    },
+    {
+      "id": "regional",
+      "name": {
+        "en": "Regional",
+        "my": "ဒေသအစားအစာ"
+      },
+      "icon": "public"
+    }
+  ]
+}

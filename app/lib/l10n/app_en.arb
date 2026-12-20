@@ -1,0 +1,69 @@
+{
+  "@@locale": "en",
+  "appTitle": "Myanmar Food Diary",
+  "tagline": "Home cooking, written down",
+  "navHome": "Home",
+  "navRecipes": "Recipes",
+  "navFavourites": "Favourites",
+  "navSettings": "Settings",
+  "searchHint": "Search recipes",
+  "featuredLabel": "Featured recipe",
+  "categoriesTitle": "Categories",
+  "popularTitle": "Popular recipes",
+  "seeAll": "See all",
+  "minutesShort": "{count} min",
+  "@minutesShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "addFavourite": "Save recipe",
+  "removeFavourite": "Remove from favourites",
+  "favouritesEmpty": "Recipes you favourite will appear here.",
+  "settingsPlaceholder": "Settings are coming soon.",
+  "language": "Language",
+  "languageEnglishShort": "EN",
+  "languageMyanmar": "မြန်မာ",
+  "loadError": "Could not load recipes.",
+  "retry": "Try again",
+  "allCategories": "All",
+  "noResults": "No recipes found.",
+  "recipeNotFound": "This recipe could not be found.",
+  "back": "Back",
+  "prepTime": "Prep",
+  "cookTime": "Cook",
+  "servingsLabel": "Serves",
+  "difficultyLabel": "Difficulty",
+  "difficultyEasy": "Easy",
+  "difficultyMedium": "Medium",
+  "difficultyHard": "Hard",
+  "ingredientsTitle": "Ingredients",
+  "instructionsTitle": "Instructions",
+  "tipsTitle": "Cooking tips",
+  "noIngredients": "Ingredients have not been added yet.",
+  "noSteps": "Cooking steps have not been added yet.",
+  "servingsCount": "{count} servings",
+  "@servingsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "decreaseServings": "Fewer servings",
+  "increaseServings": "More servings",
+  "regionLabel": "Region",
+  "caloriesLabel": "Calories",
+  "perServing": "Per serving",
+  "kcalValue": "{count} kcal",
+  "@kcalValue": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "nutritionEstimateNote": "Calories are estimates, based on USDA food composition data."
+}

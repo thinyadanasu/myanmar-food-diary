@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "categories": "categories.json",
+  "recipes": [
+    "recipes/lahpet-thoke.json",
+    "recipes/mohinga.json",
+    "recipes/mont-lone-yay-paw.json",
+    "recipes/ohn-no-khao-swe.json",
+    "recipes/pork-curry.json",
+    "recipes/prawn-curry.json",
+    "recipes/roselle-soup.json",
+    "recipes/sanwin-makin.json",
+    "recipes/shan-noodles.json",
+    "recipes/shwe-yin-aye.json"
+  ]
+}

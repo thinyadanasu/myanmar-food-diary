@@ -1,0 +1,194 @@
+{
+  "id": "ohn-no-khao-swe",
+  "categoryId": "breakfast",
+  "name": {
+    "en": "Coconut Chicken Noodles",
+    "my": "အုန်းနို့ခေါက်ဆွဲ"
+  },
+  "description": {
+    "en": "Egg noodles served with a creamy chicken and coconut broth.",
+    "my": "ကြက်သားနှင့် အုန်းနို့ဟင်းရည်အနှစ်ကို ခေါက်ဆွဲနှင့် တွဲဖက်စားသုံးသည့် ဟင်းလျာ။"
+  },
+  "image": "ohn-no-khao-swe.webp",
+  "prepMinutes": 20,
+  "cookMinutes": 40,
+  "servings": 4,
+  "difficulty": "medium",
+  "region": "Myanmar",
+  "tags": [
+    "chicken",
+    "coconut",
+    "noodles",
+    "breakfast"
+  ],
+  "ingredients": [
+    {
+      "name": {
+        "en": "Boneless chicken thigh",
+        "my": "ကြက်ပေါင်သား"
+      },
+      "quantity": 500,
+      "unit": "g",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Fresh egg noodles",
+        "my": "ကြက်ဥခေါက်ဆွဲ"
+      },
+      "quantity": 400,
+      "unit": "g",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Coconut milk",
+        "my": "အုန်းနို့"
+      },
+      "quantity": 400,
+      "unit": "ml"
+    },
+    {
+      "name": {
+        "en": "Chicken stock",
+        "my": "ကြက်ပြုတ်ရည်"
+      },
+      "quantity": 800,
+      "unit": "ml",
+      "state": "prepared"
+    },
+    {
+      "name": {
+        "en": "Chickpea flour",
+        "my": "ကုလားပဲမှုန့်"
+      },
+      "quantity": 35,
+      "unit": "g"
+    },
+    {
+      "name": {
+        "en": "Onion",
+        "my": "ကြက်သွန်နီ"
+      },
+      "quantity": 2,
+      "unit": "pcs",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Garlic",
+        "my": "ကြက်သွန်ဖြူ"
+      },
+      "quantity": 4,
+      "unit": "cloves",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Ginger",
+        "my": "ဂျင်း"
+      },
+      "quantity": 15,
+      "unit": "g",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Turmeric powder",
+        "my": "နနွင်းမှုန့်"
+      },
+      "quantity": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": {
+        "en": "Fish sauce",
+        "my": "ငံပြာရည်"
+      },
+      "quantity": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": {
+        "en": "Cooking oil",
+        "my": "ဆီ"
+      },
+      "quantity": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": {
+        "en": "Boiled eggs",
+        "my": "ကြက်ဥပြုတ်"
+      },
+      "quantity": 4,
+      "unit": "pcs",
+      "state": "cooked"
+    },
+    {
+      "name": {
+        "en": "Lime",
+        "my": "သံပရာသီး"
+      },
+      "quantity": 2,
+      "unit": "pcs",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Crispy fried noodles",
+        "my": "ခေါက်ဆွဲကြော်ကြွပ်"
+      },
+      "quantity": 50,
+      "unit": "g",
+      "state": "prepared"
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "instruction": {
+        "en": "Cut chicken into bite-sized pieces and season with turmeric and fish sauce.",
+        "my": "ကြက်သားကို အနေတော်တုံးပြီး နနွင်း၊ ငံပြာရည်တို့ဖြင့် နယ်ထားပါ။"
+      }
+    },
+    {
+      "stepNumber": 2,
+      "instruction": {
+        "en": "Pound one onion, garlic and ginger, then sauté in oil. Add chicken and stir until the outside changes colour.",
+        "my": "ကြက်သွန်နီတစ်လုံး၊ ကြက်သွန်ဖြူ၊ ဂျင်းတို့ကို ထောင်း၍ ဆီသတ်ပါ။ ကြက်သားထည့်ပြီး အပြင်ဘက်အရောင်ပြောင်းလာသည်အထိ မွှေပါ။"
+      }
+    },
+    {
+      "stepNumber": 3,
+      "instruction": {
+        "en": "Add stock and simmer. Dissolve chickpea flour in a little cold water and stir into the broth.",
+        "my": "ကြက်ပြုတ်ရည်ထည့်၍ ဆူအောင်တည်ပါ။ ပဲမှုန့်ကို ရေအေးအနည်းငယ်နှင့် ဖျော်ပြီး ဟင်းရည်ထဲမွှေထည့်ပါ။"
+      }
+    },
+    {
+      "stepNumber": 4,
+      "instruction": {
+        "en": "Pour in coconut milk and cook gently until the chicken is fully cooked and broth thickens; season to taste.",
+        "my": "အုန်းနို့ထည့်၍ ကြက်သားကျက်ပြီး ဟင်းရည်ပျစ်လာသည်အထိ မီးအေးအေးဖြင့်ချက်ပါ။ အရသာညှိပါ။"
+      }
+    },
+    {
+      "stepNumber": 5,
+      "instruction": {
+        "en": "Cook noodles separately, drain and portion into bowls. Add broth, sliced remaining onion, egg, crispy noodles and lime.",
+        "my": "ခေါက်ဆွဲကို သီးသန့်ပြုတ်၍ ရေစစ်ပြီး ပန်းကန်ထဲထည့်ပါ။ ဟင်းရည်၊ ကျန်ကြက်သွန်နီပါးပါးလှီး၊ ကြက်ဥ၊ အကြော်နှင့် သံပရာသီးတို့ ထည့်ပါ။"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "en": "Keep the coconut broth at a gentle simmer and stir regularly.",
+      "my": "အုန်းနို့ဟင်းရည်ကို မီးအေးအေးဖြင့် တည်ပြီး မကြာခဏမွှေပါ။"
+    }
+  ],
+  "nutrition": {
+    "caloriesPerServing": 935,
+    "basis": "Estimated from USDA FoodData Central (SR Legacy) and other documented sources, using the recipe quantities and original serving size. Closest-match data used for: Fresh egg noodles (Pasta, fresh-refrigerated, plain, as purchased)."
+  }
+}

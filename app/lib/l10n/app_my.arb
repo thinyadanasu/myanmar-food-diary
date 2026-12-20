@@ -1,0 +1,69 @@
+{
+  "@@locale": "my",
+  "appTitle": "မြန်မာ အစားအစာ မှတ်တမ်း",
+  "tagline": "အိမ်ချက်ဟင်း မှတ်တမ်း",
+  "navHome": "ပင်မ",
+  "navRecipes": "ချက်ပြုတ်နည်း",
+  "navFavourites": "အကြိုက်ဆုံး",
+  "navSettings": "ဆက်တင်",
+  "searchHint": "ချက်ပြုတ်နည်း ရှာရန်",
+  "featuredLabel": "အထူးရွေးချယ်ချက်",
+  "categoriesTitle": "အမျိုးအစားများ",
+  "popularTitle": "ရေပန်းစားသော ချက်ပြုတ်နည်းများ",
+  "seeAll": "အားလုံးကြည့်",
+  "minutesShort": "{count} မိနစ်",
+  "@minutesShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "addFavourite": "ချက်ပြုတ်နည်း သိမ်းရန်",
+  "removeFavourite": "အကြိုက်ဆုံးမှ ဖယ်ရှားရန်",
+  "favouritesEmpty": "သင်နှစ်သက်သော ချက်ပြုတ်နည်းများ ဤနေရာတွင် ပေါ်လာမည်။",
+  "settingsPlaceholder": "ဆက်တင်များ မကြာမီ ရောက်ရှိမည်။",
+  "language": "ဘာသာစကား",
+  "languageEnglishShort": "EN",
+  "languageMyanmar": "မြန်မာ",
+  "loadError": "ချက်ပြုတ်နည်းများ ဖွင့်မရပါ။",
+  "retry": "ထပ်ကြိုးစားပါ",
+  "allCategories": "အားလုံး",
+  "noResults": "ချက်ပြုတ်နည်း မတွေ့ပါ။",
+  "recipeNotFound": "ဤချက်ပြုတ်နည်းကို ရှာမတွေ့ပါ။",
+  "back": "နောက်သို့",
+  "prepTime": "ပြင်ဆင်ချိန်",
+  "cookTime": "ချက်ချိန်",
+  "servingsLabel": "လူဦးရေ",
+  "difficultyLabel": "ခက်ခဲမှု",
+  "difficultyEasy": "လွယ်ကူ",
+  "difficultyMedium": "အလယ်အလတ်",
+  "difficultyHard": "ခက်ခဲ",
+  "ingredientsTitle": "ပါဝင်ပစ္စည်းများ",
+  "instructionsTitle": "ချက်ပြုတ်နည်း အဆင့်များ",
+  "tipsTitle": "ချက်ပြုတ်ရေး အကြံပြုချက်များ",
+  "noIngredients": "ပါဝင်ပစ္စည်းများကို မထည့်ရသေးပါ။",
+  "noSteps": "ချက်ပြုတ်နည်း အဆင့်များကို မထည့်ရသေးပါ။",
+  "servingsCount": "{count} ပွဲ",
+  "@servingsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "decreaseServings": "လူဦးရေ လျှော့ရန်",
+  "increaseServings": "လူဦးရေ တိုးရန်",
+  "regionLabel": "ဒေသ",
+  "caloriesLabel": "ကယ်လိုရီ",
+  "perServing": "တစ်ပွဲစာ",
+  "kcalValue": "{count} kcal",
+  "@kcalValue": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "nutritionEstimateNote": "ကယ်လိုရီတန်ဖိုးများသည် USDA အစားအစာဖွဲ့စည်းမှုဒေတာအပေါ် အခြေခံသော ခန့်မှန်းတန်ဖိုးများ ဖြစ်သည်။"
+}

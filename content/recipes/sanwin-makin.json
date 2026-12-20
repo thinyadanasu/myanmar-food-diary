@@ -1,0 +1,145 @@
+{
+  "id": "sanwin-makin",
+  "categoryId": "desserts",
+  "name": {
+    "en": "Sanwin Makin",
+    "my": "ဆနွင်းမကင်း"
+  },
+  "description": {
+    "en": "A baked Myanmar semolina cake enriched with coconut milk and topped with seeds.",
+    "my": "ရွှေချီမှုန့်၊ အုန်းနို့တို့ဖြင့် ပြုလုပ်၍ နှမ်းဖြူးဖုတ်ထားသော မြန်မာ့ရိုးရာမုန့်။"
+  },
+  "image": "sanwin-makin.webp",
+  "prepMinutes": 15,
+  "cookMinutes": 65,
+  "servings": 8,
+  "difficulty": "medium",
+  "region": "Myanmar",
+  "tags": [
+    "dessert",
+    "semolina",
+    "coconut",
+    "baked"
+  ],
+  "ingredients": [
+    {
+      "name": {
+        "en": "Semolina",
+        "my": "ရွှေချီမှုန့်"
+      },
+      "quantity": 250,
+      "unit": "g"
+    },
+    {
+      "name": {
+        "en": "Coconut milk",
+        "my": "အုန်းနို့"
+      },
+      "quantity": 400,
+      "unit": "ml"
+    },
+    {
+      "name": {
+        "en": "Water",
+        "my": "ရေ"
+      },
+      "quantity": 250,
+      "unit": "ml"
+    },
+    {
+      "name": {
+        "en": "Sugar",
+        "my": "သကြား"
+      },
+      "quantity": 140,
+      "unit": "g"
+    },
+    {
+      "name": {
+        "en": "Butter",
+        "my": "ထောပတ်"
+      },
+      "quantity": 45,
+      "unit": "g"
+    },
+    {
+      "name": {
+        "en": "Eggs",
+        "my": "ကြက်ဥ"
+      },
+      "quantity": 2,
+      "unit": "pcs",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Salt",
+        "my": "ဆား"
+      },
+      "quantity": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "name": {
+        "en": "Sesame seeds",
+        "my": "နှမ်း"
+      },
+      "quantity": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "instruction": {
+        "en": "Preheat the oven to 180°C and grease a 20 cm baking pan with a little of the butter.",
+        "my": "မီးဖိုကို ၁၈၀ ဒီဂရီစင်တီဂရိတ် ကြိုပူထားပါ။ ၂၀ စင်တီမီတာ မုန့်ဖုတ်ခွက်ကို ထောပတ်အနည်းငယ် သုတ်ပါ။"
+      }
+    },
+    {
+      "stepNumber": 2,
+      "instruction": {
+        "en": "Toast semolina in a dry pan over low heat until lightly golden and fragrant, stirring continuously.",
+        "my": "ရွှေချီမှုန့်ကို ဆီမပါသောဒယ်အိုးတွင် မီးအေးအေးဖြင့် ရွှေရောင်သန်း၍ မွှေးလာသည်အထိ အဆက်မပြတ်မွှေလှော်ပါ။"
+      }
+    },
+    {
+      "stepNumber": 3,
+      "instruction": {
+        "en": "Combine coconut milk, water, sugar, salt and beaten eggs. Slowly whisk in the semolina.",
+        "my": "အုန်းနို့၊ ရေ၊ သကြား၊ ဆားနှင့် ခလောက်ထားသော ကြက်ဥတို့ကို ရောပါ။ ရွှေချီမှုန့်ကို ဖြည်းဖြည်းထည့်မွှေပါ။"
+      }
+    },
+    {
+      "stepNumber": 4,
+      "instruction": {
+        "en": "Cook the mixture over low heat, stirring constantly until thick, then mix in remaining butter.",
+        "my": "မီးအေးအေးဖြင့် အဆက်မပြတ်မွှေချက်၍ ပျစ်လာလျှင် ကျန်ထောပတ်ထည့်မွှေပါ။"
+      }
+    },
+    {
+      "stepNumber": 5,
+      "instruction": {
+        "en": "Spread in the pan, sprinkle with sesame and bake for roughly 35–45 minutes until set and golden.",
+        "my": "မုန့်ဖုတ်ခွက်ထဲထည့်၍ မျက်နှာပြင်ညီအောင်လုပ်ပါ။ နှမ်းဖြူးပြီး မုန့်ကျက်၍ ရွှေရောင်သန်းသည်အထိ ၃၅ မှ ၄၅ မိနစ်ခန့် ဖုတ်ပါ။"
+      }
+    },
+    {
+      "stepNumber": 6,
+      "instruction": {
+        "en": "Cool before cutting into squares or diamonds.",
+        "my": "အအေးခံပြီးမှ လေးထောင့် သို့မဟုတ် စိန်ပုံသဏ္ဌာန် ဖြတ်ပါ။"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "en": "Keep stirring the semolina mixture until thick to avoid scorching.",
+      "my": "ရွှေချီအနှစ် မတူးစေရန် ပျစ်လာသည်အထိ အဆက်မပြတ် မွှေပါ။"
+    }
+  ],
+  "nutrition": {
+    "caloriesPerServing": 340,
+    "basis": "Estimated from USDA FoodData Central (SR Legacy) and other documented sources, using the recipe quantities and original serving size."
+  }
+}

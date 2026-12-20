@@ -1,0 +1,130 @@
+{
+  "id": "mont-lone-yay-paw",
+  "categoryId": "desserts",
+  "name": {
+    "en": "Mont Lone Yay Paw",
+    "my": "မုန့်လုံးရေပေါ်"
+  },
+  "description": {
+    "en": "Chewy rice dumplings filled with palm jaggery and finished with fresh coconut.",
+    "my": "ထန်းလျက်အဆာသွပ်ထားသော ကောက်ညှင်းမုန့်လုံးကို အုန်းသီးခြစ်ဖြူး၍ စားသုံးရသည့် သင်္ကြန်ရိုးရာမုန့်။"
+  },
+  "image": "mont-lone-yay-paw.webp",
+  "prepMinutes": 30,
+  "cookMinutes": 15,
+  "servings": 6,
+  "difficulty": "medium",
+  "region": "Myanmar",
+  "tags": [
+    "thingyan",
+    "dessert",
+    "glutinous-rice",
+    "jaggery"
+  ],
+  "ingredients": [
+    {
+      "name": {
+        "en": "Glutinous rice flour",
+        "my": "ကောက်ညှင်းမှုန့်"
+      },
+      "quantity": 240,
+      "unit": "g"
+    },
+    {
+      "name": {
+        "en": "Rice flour",
+        "my": "ဆန်မှုန့်"
+      },
+      "quantity": 60,
+      "unit": "g"
+    },
+    {
+      "name": {
+        "en": "Water for dough",
+        "my": "မုန့်နယ်ရန်ရေ"
+      },
+      "quantity": 220,
+      "unit": "ml"
+    },
+    {
+      "name": {
+        "en": "Palm jaggery",
+        "my": "ထန်းလျက်"
+      },
+      "quantity": 100,
+      "unit": "g"
+    },
+    {
+      "name": {
+        "en": "Grated coconut",
+        "my": "အုန်းသီးခြစ်"
+      },
+      "quantity": 100,
+      "unit": "g",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Salt",
+        "my": "ဆား"
+      },
+      "quantity": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "name": {
+        "en": "Water for boiling",
+        "my": "မုန့်ပြုတ်ရန်ရေ"
+      },
+      "quantity": 2000,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "instruction": {
+        "en": "Cut jaggery into about 24 small pieces. Mix the two flours and salt.",
+        "my": "ထန်းလျက်ကို အတုံးငယ် ၂၄ တုံးခန့် ဖြတ်ပါ။ ကောက်ညှင်းမှုန့်၊ ဆန်မှုန့်နှင့် ဆားတို့ကို ရောပါ။"
+      }
+    },
+    {
+      "stepNumber": 2,
+      "instruction": {
+        "en": "Add dough water little by little until a soft, pliable dough forms.",
+        "my": "မုန့်နယ်ရန်ရေကို ဖြည်းဖြည်းထည့်၍ ပျော့ပျောင်းသော မုန့်သားရသည်အထိ နယ်ပါ။"
+      }
+    },
+    {
+      "stepNumber": 3,
+      "instruction": {
+        "en": "Divide the dough into small portions, flatten, enclose one piece of jaggery in each and roll into sealed balls.",
+        "my": "မုန့်သားကို အပိုင်းငယ်များခွဲ၍ ပြားအောင်လုပ်ပြီး ထန်းလျက်တစ်တုံးစီ အလယ်တွင်ထည့်ကာ အပေါက်မရှိအောင် လုံးပါ။"
+      }
+    },
+    {
+      "stepNumber": 4,
+      "instruction": {
+        "en": "Boil in batches until the balls float and the dough is cooked. Cut one open to check if necessary.",
+        "my": "မုန့်လုံးများကို အနည်းငယ်စီ ရေနွေးဆူဆူထဲ ထည့်ပြုတ်ပါ။ ရေပေါ်ပေါ်လာ၍ မုန့်သားကျက်သည်အထိ ပြုတ်ပါ။ လိုပါက တစ်လုံးခွဲ၍ စစ်ပါ။"
+      }
+    },
+    {
+      "stepNumber": 5,
+      "instruction": {
+        "en": "Lift out, drain and sprinkle with grated coconut. Let the hot filling cool slightly before eating.",
+        "my": "ဆယ်ယူ၍ ရေစစ်ပြီး အုန်းသီးခြစ်ဖြူးပါ။ အတွင်းရှိ ထန်းလျက်ပူပူ အနည်းငယ်အေးမှ စားပါ။"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "en": "Seal the dough well to prevent jaggery leaking into the boiling water.",
+      "my": "ထန်းလျက်ရည် ရေထဲမထွက်စေရန် မုန့်သားကို အပေါက်မရှိအောင် လုံးပါ။"
+    }
+  ],
+  "nutrition": {
+    "caloriesPerServing": 305,
+    "basis": "Estimated from USDA FoodData Central (SR Legacy) and other documented sources, using the recipe quantities and original serving size. Closest-match data used for: Glutinous rice flour (Rice flour, white, unenriched); Palm jaggery (Sugars, brown)."
+  }
+}

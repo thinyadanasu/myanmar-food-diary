@@ -1,0 +1,157 @@
+{
+  "id": "shwe-yin-aye",
+  "categoryId": "desserts",
+  "name": {
+    "en": "Shwe Yin Aye",
+    "my": "ရွှေရင်အေး"
+  },
+  "description": {
+    "en": "A chilled coconut milk dessert with sticky rice, sago, jelly and bread.",
+    "my": "အုန်းနို့အေးအေးတွင် ကောက်ညှင်း၊ သာကူ၊ မုန့်လက်ဆောင်းနှင့် ပေါင်မုန့်တို့ ထည့်စားရသော အချိုပွဲ။"
+  },
+  "image": "shwe-yin-aye.webp",
+  "prepMinutes": 20,
+  "cookMinutes": 20,
+  "servings": 4,
+  "difficulty": "easy",
+  "region": "Myanmar",
+  "tags": [
+    "thingyan",
+    "dessert",
+    "coconut",
+    "sago",
+    "chilled"
+  ],
+  "ingredients": [
+    {
+      "name": {
+        "en": "Cooked sticky rice",
+        "my": "ကောက်ညှင်းပေါင်း"
+      },
+      "quantity": 200,
+      "unit": "g",
+      "state": "cooked"
+    },
+    {
+      "name": {
+        "en": "Small sago pearls",
+        "my": "သာကူစေ့"
+      },
+      "quantity": 50,
+      "unit": "g"
+    },
+    {
+      "name": {
+        "en": "Ready-made mont let saung jelly",
+        "my": "မုန့်လက်ဆောင်းဖတ်"
+      },
+      "quantity": 200,
+      "unit": "g",
+      "state": "prepared"
+    },
+    {
+      "name": {
+        "en": "Ready-made coconut jelly",
+        "my": "အုန်းကျောက်ကျော"
+      },
+      "quantity": 120,
+      "unit": "g",
+      "state": "prepared"
+    },
+    {
+      "name": {
+        "en": "Coconut milk",
+        "my": "အုန်းနို့"
+      },
+      "quantity": 400,
+      "unit": "ml"
+    },
+    {
+      "name": {
+        "en": "Drinking water",
+        "my": "သောက်ရေ"
+      },
+      "quantity": 300,
+      "unit": "ml"
+    },
+    {
+      "name": {
+        "en": "Sugar",
+        "my": "သကြား"
+      },
+      "quantity": 80,
+      "unit": "g"
+    },
+    {
+      "name": {
+        "en": "Salt",
+        "my": "ဆား"
+      },
+      "quantity": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "name": {
+        "en": "White bread",
+        "my": "ပေါင်မုန့်"
+      },
+      "quantity": 4,
+      "unit": "slices"
+    },
+    {
+      "name": {
+        "en": "Ice",
+        "my": "ရေခဲ"
+      },
+      "quantity": 200,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "instruction": {
+        "en": "Cook sago pearls in water according to their packet instructions until translucent; drain and rinse with cool drinking water.",
+        "my": "သာကူစေ့ကို အထုပ်ပါညွှန်ကြားချက်အတိုင်း ကြည်လာသည်အထိ ပြုတ်၍ ရေစစ်ပြီး သောက်ရေအေးဖြင့် ဆေးပါ။"
+      }
+    },
+    {
+      "stepNumber": 2,
+      "instruction": {
+        "en": "Dissolve sugar in half the drinking water over low heat, then cool the syrup.",
+        "my": "သောက်ရေတစ်ဝက်ထဲ သကြားထည့်၍ မီးအေးအေးဖြင့် ကျိုပြီး အအေးခံပါ။"
+      }
+    },
+    {
+      "stepNumber": 3,
+      "instruction": {
+        "en": "Combine coconut milk with remaining drinking water and salt; chill in the refrigerator.",
+        "my": "အုန်းနို့ကို ကျန်သောက်ရေ၊ ဆားတို့နှင့် ရော၍ ရေခဲသေတ္တာထဲ အအေးခံပါ။"
+      }
+    },
+    {
+      "stepNumber": 4,
+      "instruction": {
+        "en": "Divide cooked sticky rice, sago, both jellies and bread pieces among bowls.",
+        "my": "ကောက်ညှင်းပေါင်း၊ သာကူ၊ မုန့်လက်ဆောင်းဖတ်၊ ကျောက်ကျောနှင့် ပေါင်မုန့်အပိုင်းများကို ပန်းကန်များထဲ ခွဲထည့်ပါ။"
+      }
+    },
+    {
+      "stepNumber": 5,
+      "instruction": {
+        "en": "Pour in chilled coconut milk, add syrup to taste and ice. Serve immediately.",
+        "my": "အုန်းနို့အေးအေးဆမ်း၍ သကြားရည်ကို နှစ်သက်သလိုထည့်ပြီး ရေခဲထည့်ပါ။ ချက်ချင်းတည်ခင်းပါ။"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "en": "The preparation time assumes sticky rice and both jellies are ready to use.",
+      "my": "ဖော်ပြထားသော ပြင်ဆင်ချိန်သည် ကောက်ညှင်းပေါင်းနှင့် မုန့်ဖတ်များ အသင့်ရှိပြီးသားအတွက် ဖြစ်ပါသည်။"
+    },
+    {
+      "en": "Add bread just before serving so it retains some texture.",
+      "my": "ပေါင်မုန့်ကို စားခါနီးမှ ထည့်ပါ။"
+    }
+  ]
+}

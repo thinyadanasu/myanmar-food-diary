@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "recipe.schema.json",
+  "title": "Myanmar Food Diary recipe",
+  "type": "object",
+  "required": ["id", "categoryId", "name", "description"],
+  "additionalProperties": false,
+  "$defs": {
+    "text": {
+      "type": "object",
+      "required": ["en", "my"],
+      "additionalProperties": false,
+      "properties": {
+        "en": {"type": "string"},
+        "my": {"type": "string"}
+      }
+    },
+    "minutes": {"type": ["integer", "null"], "minimum": 0}
+  },
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+    "categoryId": {"type": "string"},
+    "name": {"$ref": "#/$defs/text"},
+    "description": {"$ref": "#/$defs/text"},
+    "prepMinutes": {"$ref": "#/$defs/minutes"},
+    "cookMinutes": {"$ref": "#/$defs/minutes"},
+    "servings": {"type": ["integer", "null"], "minimum": 1},
+    "difficulty": {"enum": ["easy", "medium", "hard", null]},
+    "region": {"type": ["string", "null"]},
+    "tags": {"type": "array", "items": {"type": "string"}},
+    "ingredients": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "additionalProperties": false,
+        "properties": {
+          "name": {"$ref": "#/$defs/text"},
+          "quantity": {"type": ["number", "null"], "exclusiveMinimum": 0},
+          "unit": {"type": ["string", "null"]},
+          "state": {
+            "enum": ["raw", "cooked", "dried", "prepared"],
+            "description": "Form the quantity refers to; used for nutrition estimates."
+          }
+        }
+      }
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["stepNumber", "instruction"],
+        "additionalProperties": false,
+        "properties": {
+          "stepNumber": {"type": "integer", "minimum": 1},
+          "instruction": {"$ref": "#/$defs/text"},
+          "image": {"type": ["string", "null"]},
+          "durationMinutes": {"$ref": "#/$defs/minutes"}
+        }
+      }
+    },
+    "tips": {"type": "array", "items": {"$ref": "#/$defs/text"}},
+    "nutrition": {
+      "type": "object",
+      "description": "Optional. Estimated values; omit when they cannot be supported by composition data.",
+      "required": ["caloriesPerServing"],
+      "additionalProperties": false,
+      "properties": {
+        "caloriesPerServing": {"type": "number", "exclusiveMinimum": 0, "maximum": 5000, "description": "Estimated kcal per serving at the recipe's original serving size."},
+        "basis": {"type": "string", "description": "Data source, assumptions and exclusions."}
+      }
+    },
+    "featured": {"type": "boolean"},
+    "image": {
+      "type": ["string", "null"],
+      "description": "File name inside content/images/."
+    }
+  }
+}

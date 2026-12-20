@@ -1,0 +1,157 @@
+{
+  "id": "pork-curry",
+  "categoryId": "curries",
+  "name": {
+    "en": "Myanmar Pork Curry",
+    "my": "ဝက်သားဆီပြန်"
+  },
+  "description": {
+    "en": "Tender pork in a concentrated onion and spice gravy, cooked until oil rises.",
+    "my": "ကြက်သွန်နှင့် ဟင်းခတ်အနှစ်များဖြင့် ဝက်သားနူးအောင် ဆီပြန်ချက်ထားသော ဟင်း။"
+  },
+  "image": "pork-curry.webp",
+  "prepMinutes": 20,
+  "cookMinutes": 85,
+  "servings": 4,
+  "difficulty": "medium",
+  "region": "Myanmar",
+  "tags": [
+    "pork",
+    "curry",
+    "sipyan",
+    "rice"
+  ],
+  "ingredients": [
+    {
+      "name": {
+        "en": "Pork belly",
+        "my": "ဝက်သုံးထပ်သား"
+      },
+      "quantity": 600,
+      "unit": "g",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Onion",
+        "my": "ကြက်သွန်နီ"
+      },
+      "quantity": 2,
+      "unit": "pcs",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Garlic",
+        "my": "ကြက်သွန်ဖြူ"
+      },
+      "quantity": 6,
+      "unit": "cloves",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Ginger",
+        "my": "ဂျင်း"
+      },
+      "quantity": 20,
+      "unit": "g",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Turmeric powder",
+        "my": "နနွင်းမှုန့်"
+      },
+      "quantity": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": {
+        "en": "Chilli powder",
+        "my": "ငရုတ်သီးမှုန့်"
+      },
+      "quantity": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": {
+        "en": "Cooking oil",
+        "my": "ဆီ"
+      },
+      "quantity": 4,
+      "unit": "tbsp"
+    },
+    {
+      "name": {
+        "en": "Fish sauce",
+        "my": "ငံပြာရည်"
+      },
+      "quantity": 1.5,
+      "unit": "tbsp"
+    },
+    {
+      "name": {
+        "en": "Water",
+        "my": "ရေ"
+      },
+      "quantity": 400,
+      "unit": "ml"
+    },
+    {
+      "name": {
+        "en": "Salt",
+        "my": "ဆား"
+      },
+      "quantity": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "instruction": {
+        "en": "Cut pork into chunks and mix with turmeric, fish sauce and salt.",
+        "my": "ဝက်သားကို အနေတော်တုံး၍ နနွင်း၊ ငံပြာရည်၊ ဆားတို့ဖြင့် နယ်ပါ။"
+      }
+    },
+    {
+      "stepNumber": 2,
+      "instruction": {
+        "en": "Pound onion, garlic and ginger into a coarse paste. Sauté in oil until golden and fragrant.",
+        "my": "ကြက်သွန်နီ၊ ကြက်သွန်ဖြူနှင့် ဂျင်းတို့ကို ထောင်းပြီး ဆီပူတွင် ရွှေရောင်သန်း၍ မွှေးလာသည်အထိ ဆီသတ်ပါ။"
+      }
+    },
+    {
+      "stepNumber": 3,
+      "instruction": {
+        "en": "Stir in chilli powder and pork; cook briefly, coating the meat in the paste.",
+        "my": "ငရုတ်သီးမှုန့်နှင့် ဝက်သားထည့်၍ ဟင်းအနှစ်များ အသားတွင်ကပ်အောင် မွှေချက်ပါ။"
+      }
+    },
+    {
+      "stepNumber": 4,
+      "instruction": {
+        "en": "Pour in water, cover and simmer until the pork is tender. Add a little hot water if needed.",
+        "my": "ရေထည့်၍ အဖုံးအုပ်ပြီး ဝက်သားနူးသည်အထိ မီးအေးအေးဖြင့်ချက်ပါ။ လိုအပ်ပါက ရေနွေးအနည်းငယ်ထပ်ထည့်ပါ။"
+      }
+    },
+    {
+      "stepNumber": 5,
+      "instruction": {
+        "en": "Uncover and reduce the gravy gently until thick and oil appears on top. Serve with rice.",
+        "my": "အဖုံးဖွင့်ပြီး ဟင်းအနှစ်ပျစ်၍ ဆီပြန်လာသည်အထိ မီးအေးအေးဖြင့် ချက်ပါ။ ထမင်းနှင့် တွဲဖက်စားပါ။"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "en": "Stir more frequently as the gravy reduces so the onion paste does not burn.",
+      "my": "ဟင်းရည်ခန်းလာပါက ကြက်သွန်အနှစ်မတူးစေရန် မကြာခဏမွှေပါ။"
+    }
+  ],
+  "nutrition": {
+    "caloriesPerServing": 935,
+    "basis": "Estimated from USDA FoodData Central (SR Legacy) and other documented sources, using the recipe quantities and original serving size."
+  }
+}

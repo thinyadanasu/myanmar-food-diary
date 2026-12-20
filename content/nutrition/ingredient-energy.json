@@ -1,0 +1,527 @@
+{
+  "source": "Mixed sources, see sourceType on each entry. Default: USDA FoodData Central, SR Legacy (April 2018), nutrient 1008 Energy (kcal), with portion weights from the USDA food_portion table unless noted.",
+  "notes": [
+    "Keys are 'English ingredient name' or 'English ingredient name:state'. When an ingredient has a state in the recipe, 'name:state' is tried before 'name'.",
+    "Entries with proxy=true use the closest available food because the exact food is not in any source used; the estimator reports every proxy it used.",
+    "Entries with exclude=true contribute 0 kcal and are reported; use only for low-energy aromatics or foods with no composition data.",
+    "Ingredients with no entry make the whole recipe 'unresolved': no calories are stored for it.",
+    "Every non-zero entry has a sourceType: usda (USDA FoodData Central), regional_database (published non-USDA composition data), product_label (commercial nutrition label), proxy (documented substitute for a food with no exact data) or definition (e.g. water = 0 kcal).",
+    "sourceUrl points at the record the value comes from; sourceId names it. A note says when a value could not be re-checked against the source page."
+  ],
+  "ingredients": {
+    "Fish fillets:raw": {
+      "sourceType": "usda",
+      "sourceId": "FDC 175165",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/175165/nutrients",
+      "description": "Fish, catfish, channel, farmed, raw",
+      "kcal100": 119,
+      "note": "Species is not stated in the recipe; farmed catfish assumed."
+    },
+    "Dried rice noodles:dried": {
+      "sourceType": "usda",
+      "sourceId": "FDC 169742",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169742/nutrients",
+      "description": "Rice noodles, dry",
+      "kcal100": 364
+    },
+    "Dried Shan rice noodles:dried": {
+      "sourceType": "usda",
+      "sourceId": "FDC 169742",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169742/nutrients",
+      "description": "Rice noodles, dry",
+      "kcal100": 364,
+      "proxy": true,
+      "note": "Approximation: the generic USDA dried rice noodle value is used for Shan rice noodles."
+    },
+    "Banana stem:raw": {
+      "exclude": true,
+      "reason": "No composition data; low-energy raw vegetable."
+    },
+    "Lemongrass:raw": {
+      "exclude": true,
+      "reason": "Aromatic removed before serving; no per-stalk weight in USDA data."
+    },
+    "Onion:raw": {
+      "sourceType": "usda",
+      "sourceId": "FDC 170000",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/170000/nutrients",
+      "description": "Onions, raw",
+      "kcal100": 40,
+      "grams": {
+        "pcs": 110
+      },
+      "note": "pcs = USDA medium onion."
+    },
+    "Garlic:raw": {
+      "sourceType": "usda",
+      "sourceId": "FDC 169230",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+      "description": "Garlic, raw",
+      "kcal100": 149,
+      "grams": {
+        "cloves": 3
+      }
+    },
+    "Ginger:raw": {
+      "sourceType": "usda",
+      "sourceId": "FDC 169231",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169231/nutrients",
+      "description": "Ginger root, raw",
+      "kcal100": 80
+    },
+    "Turmeric powder": {
+      "sourceType": "usda",
+      "sourceId": "FDC 172231",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/172231/nutrients",
+      "description": "Spices, turmeric, ground",
+      "kcal100": 312,
+      "grams": {
+        "tsp": 3
+      }
+    },
+    "Chickpea flour": {
+      "sourceType": "usda",
+      "sourceId": "FDC 174288",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/174288/nutrients",
+      "description": "Chickpea flour (besan)",
+      "kcal100": 387
+    },
+    "Toasted rice flour": {
+      "sourceType": "usda",
+      "sourceId": "FDC 169714",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169714/nutrients",
+      "description": "Rice flour, white, unenriched",
+      "kcal100": 366,
+      "proxy": true,
+      "note": "Toasting is assumed not to change the energy content."
+    },
+    "Fish sauce": {
+      "sourceType": "usda",
+      "sourceId": "FDC 174531",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/174531/nutrients",
+      "description": "Sauce, fish, ready-to-serve",
+      "kcal100": 35,
+      "grams": {
+        "tbsp": 18,
+        "tsp": 6
+      }
+    },
+    "Cooking oil": {
+      "sourceType": "usda",
+      "sourceId": "FDC 171411",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+      "description": "Oil, soybean, salad or cooking",
+      "kcal100": 884,
+      "grams": {
+        "tbsp": 13.6,
+        "tsp": 4.5
+      },
+      "note": "Vegetable cooking oils are all about 884 kcal/100 g."
+    },
+    "Peanut oil": {
+      "sourceType": "usda",
+      "sourceId": "FDC 171410",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/171410/nutrients",
+      "description": "Oil, peanut, salad or cooking",
+      "kcal100": 884,
+      "grams": {
+        "tbsp": 13.5,
+        "tsp": 4.5
+      }
+    },
+    "Water": {
+      "sourceType": "definition",
+      "kcal100": 0,
+      "grams": {
+        "ml": 1
+      }
+    },
+    "Drinking water": {
+      "sourceType": "definition",
+      "kcal100": 0,
+      "grams": {
+        "ml": 1
+      }
+    },
+    "Water for dough": {
+      "sourceType": "definition",
+      "kcal100": 0,
+      "grams": {
+        "ml": 1
+      }
+    },
+    "Water for boiling": {
+      "sourceType": "definition",
+      "kcal100": 0,
+      "grams": {
+        "ml": 1
+      }
+    },
+    "Ice": {
+      "sourceType": "definition",
+      "kcal100": 0
+    },
+    "Boiled eggs:cooked": {
+      "sourceType": "usda",
+      "sourceId": "FDC 173424",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/173424/nutrients",
+      "description": "Egg, whole, cooked, hard-boiled",
+      "kcal100": 155,
+      "grams": {
+        "pcs": 50
+      },
+      "note": "pcs = USDA large egg."
+    },
+    "Eggs:raw": {
+      "sourceType": "usda",
+      "sourceId": "FDC 171287",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/171287/nutrients",
+      "description": "Egg, whole, raw, fresh",
+      "kcal100": 143,
+      "grams": {
+        "pcs": 50
+      },
+      "note": "pcs = USDA large egg."
+    },
+    "Coriander:raw": {
+      "sourceType": "usda",
+      "sourceId": "FDC 169997",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169997/nutrients",
+      "description": "Coriander (cilantro) leaves, raw",
+      "kcal100": 23
+    },
+    "Lime:raw": {
+      "sourceType": "usda",
+      "sourceId": "FDC 168155",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/168155/nutrients",
+      "description": "Limes, raw",
+      "kcal100": 30,
+      "grams": {
+        "pcs": 67
+      },
+      "note": "Whole fruit counted although wedges are only squeezed."
+    },
+    "Lime juice": {
+      "sourceType": "usda",
+      "sourceId": "FDC 168156",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/168156/nutrients",
+      "description": "Lime juice, raw",
+      "kcal100": 25,
+      "grams": {
+        "tbsp": 15.4,
+        "tsp": 5.1
+      }
+    },
+    "Tomatoes:raw": {
+      "sourceType": "usda",
+      "sourceId": "FDC 170457",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+      "description": "Tomatoes, red, ripe, raw, year round average",
+      "kcal100": 18
+    },
+    "Cabbage:raw": {
+      "sourceType": "usda",
+      "sourceId": "FDC 169975",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169975/nutrients",
+      "description": "Cabbage, raw",
+      "kcal100": 25
+    },
+    "Green chilli:raw": {
+      "sourceType": "usda",
+      "sourceId": "FDC 170497",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/170497/nutrients",
+      "description": "Peppers, hot chili, green, raw",
+      "kcal100": 40,
+      "grams": {
+        "pcs": 45
+      }
+    },
+    "Spring onion:raw": {
+      "sourceType": "usda",
+      "sourceId": "FDC 170005",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+      "description": "Onions, spring or scallions (includes tops and bulb), raw",
+      "kcal100": 32
+    },
+    "Chilli powder": {
+      "sourceType": "usda",
+      "sourceId": "FDC 170932",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/170932/nutrients",
+      "description": "Spices, pepper, red or cayenne",
+      "kcal100": 318,
+      "grams": {
+        "tsp": 1.8
+      },
+      "note": "Ground dried chilli taken as cayenne."
+    },
+    "Light soy sauce": {
+      "sourceType": "usda",
+      "sourceId": "FDC 174277",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+      "description": "Soy sauce made from soy and wheat (shoyu)",
+      "kcal100": 53,
+      "grams": {
+        "tbsp": 16,
+        "tsp": 5.3
+      }
+    },
+    "Minced chicken:raw": {
+      "sourceType": "usda",
+      "sourceId": "FDC 171116",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/171116/nutrients",
+      "description": "Chicken, ground, raw",
+      "kcal100": 143
+    },
+    "Boneless chicken thigh:raw": {
+      "sourceType": "usda",
+      "sourceId": "FDC 173627",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/173627/nutrients",
+      "description": "Chicken, broilers or fryers, dark meat, thigh, meat only, raw",
+      "kcal100": 121,
+      "note": "Skin assumed removed."
+    },
+    "Peeled and deveined prawns:raw": {
+      "sourceType": "usda",
+      "sourceId": "FDC 174210",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/174210/nutrients",
+      "description": "Crustaceans, shrimp, mixed species, raw (may contain additives to retain moisture)",
+      "kcal100": 71
+    },
+    "Roasted peanuts": {
+      "sourceType": "usda",
+      "sourceId": "FDC 173806",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/173806/nutrients",
+      "description": "Peanuts, all types, dry-roasted, without salt",
+      "kcal100": 587
+    },
+    "Pickled mustard greens:prepared": {
+      "sourceType": "usda",
+      "sourceId": "FDC 169256",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169256/nutrients",
+      "description": "Mustard greens, raw",
+      "kcal100": 27,
+      "proxy": true,
+      "note": "Pickled greens are not in SR Legacy; raw mustard greens used."
+    },
+    "Chicken stock:prepared": {
+      "sourceType": "usda",
+      "sourceId": "FDC 171609",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/171609/nutrients",
+      "description": "Soup, chicken broth, low sodium, canned",
+      "kcal100": 16,
+      "grams": {
+        "ml": 1.01
+      }
+    },
+    "Coconut milk": {
+      "sourceType": "usda",
+      "sourceId": "FDC 170173",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/170173/nutrients",
+      "description": "Nuts, coconut milk, canned (liquid expressed from grated meat and water)",
+      "kcal100": 197,
+      "grams": {
+        "ml": 0.955
+      },
+      "note": "Canned coconut milk assumed (226 g per cup)."
+    },
+    "Crispy fried noodles:prepared": {
+      "sourceType": "usda",
+      "sourceId": "FDC 168905",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/168905/nutrients",
+      "description": "Noodles, chinese, chow mein",
+      "kcal100": 471
+    },
+    "Semolina": {
+      "sourceType": "usda",
+      "sourceId": "FDC 168933",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/168933/nutrients",
+      "description": "Semolina, unenriched",
+      "kcal100": 360
+    },
+    "Sugar": {
+      "sourceType": "usda",
+      "sourceId": "FDC 169655",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+      "description": "Sugars, granulated",
+      "kcal100": 387
+    },
+    "Butter": {
+      "sourceType": "usda",
+      "sourceId": "FDC 173410",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/173410/nutrients",
+      "description": "Butter, salted",
+      "kcal100": 717
+    },
+    "Salt": {
+      "sourceType": "usda",
+      "sourceId": "FDC 173468",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+      "description": "Salt, table",
+      "kcal100": 0,
+      "grams": {
+        "tsp": 6
+      }
+    },
+    "Sesame seeds": {
+      "sourceType": "usda",
+      "sourceId": "FDC 170150",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/170150/nutrients",
+      "description": "Seeds, sesame seeds, whole, dried",
+      "kcal100": 573,
+      "grams": {
+        "tbsp": 9
+      }
+    },
+    "Toasted sesame seeds": {
+      "sourceType": "usda",
+      "sourceId": "FDC 170151",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/170151/nutrients",
+      "description": "Seeds, sesame seeds, whole, roasted and toasted",
+      "kcal100": 565,
+      "grams": {
+        "tbsp": 9
+      },
+      "note": "Tablespoon weight taken from raw sesame seeds."
+    },
+    "Glutinous rice flour": {
+      "sourceType": "usda",
+      "sourceId": "FDC 169714",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169714/nutrients",
+      "description": "Rice flour, white, unenriched",
+      "kcal100": 366,
+      "proxy": true,
+      "note": "Glutinous rice flour is not in SR Legacy."
+    },
+    "Rice flour": {
+      "sourceType": "usda",
+      "sourceId": "FDC 169714",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169714/nutrients",
+      "description": "Rice flour, white, unenriched",
+      "kcal100": 366
+    },
+    "Palm jaggery": {
+      "sourceType": "usda",
+      "sourceId": "FDC 168833",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/168833/nutrients",
+      "description": "Sugars, brown",
+      "kcal100": 380,
+      "proxy": true,
+      "note": "Palm jaggery is not in SR Legacy; brown sugar used."
+    },
+    "Grated coconut:raw": {
+      "sourceType": "usda",
+      "sourceId": "FDC 170169",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/170169/nutrients",
+      "description": "Nuts, coconut meat, raw",
+      "kcal100": 354
+    },
+    "Cooked sticky rice:cooked": {
+      "sourceType": "usda",
+      "sourceId": "FDC 169711",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169711/nutrients",
+      "description": "Rice, white, glutinous, unenriched, cooked",
+      "kcal100": 97
+    },
+    "Small sago pearls": {
+      "sourceType": "usda",
+      "sourceId": "FDC 169717",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169717/nutrients",
+      "description": "Tapioca, pearl, dry",
+      "kcal100": 358,
+      "proxy": true,
+      "note": "Sago pearls taken as dry tapioca pearls."
+    },
+    "White bread": {
+      "sourceType": "usda",
+      "sourceId": "FDC 174924",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/174924/nutrients",
+      "description": "Bread, white, commercially prepared",
+      "kcal100": 266,
+      "grams": {
+        "slices": 29
+      }
+    },
+    "Fresh egg noodles:raw": {
+      "sourceType": "usda",
+      "sourceId": "FDC 169727",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169727/nutrients",
+      "description": "Pasta, fresh-refrigerated, plain, as purchased",
+      "kcal100": 288,
+      "proxy": true,
+      "note": "SR Legacy has no entry named fresh egg noodles. This is the closest fresh, uncooked, egg-containing product; the dry (384) and cooked (138) egg noodle values are deliberately not used."
+    },
+    "Pork belly:raw": {
+      "sourceType": "usda",
+      "sourceId": "FDC 167812",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/167812/nutrients",
+      "description": "Pork, fresh, belly, raw",
+      "kcal100": 518
+    },
+    "Ready-to-eat fermented tea leaves:prepared": {
+      "sourceType": "product_label",
+      "sourceId": "U Kar Ka pickled tea leaves (Rangoon Marketplace listing)",
+      "sourceUrl": "https://www.rangoonmarketplace.com/product-page/ဦး-က-က-လက်ဖက်နှပ်-အချဉ်",
+      "description": "Ready-to-eat pickled (fermented) tea leaves",
+      "kcal100": 97,
+      "note": "Value taken from the commercial product label as supplied by the project owner; the label table could not be read from the web page."
+    },
+    "Fried assorted beans:prepared": {
+      "sourceType": "product_label",
+      "sourceId": "A Yee Taung assorted fried beans (Rangoon Marketplace listing)",
+      "sourceUrl": "https://www.rangoonmarketplace.com/product-page/a-yee-taung-assorted-fried-beans",
+      "description": "Assorted fried beans, peanuts, chickpeas, sesame and garlic, fried in peanut oil",
+      "kcal100": 496,
+      "note": "Value taken from the commercial product label as supplied by the project owner; the label table could not be read from the web page."
+    },
+    "Fried garlic:prepared": {
+      "sourceType": "product_label",
+      "sourceId": "Coles Asia Crispy Fried Garlic 110g",
+      "sourceUrl": "https://www.coles.com.au/product/coles-asia-crispy-fried-garlic-110g-9057346",
+      "description": "Crispy fried garlic",
+      "kcal100": 466,
+      "note": "Value taken from the commercial product label as supplied by the project owner; the retailer page could not be fetched."
+    },
+    "Pre-cooked bamboo shoots:cooked": {
+      "sourceType": "usda",
+      "sourceId": "FDC 169211",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169211/nutrients",
+      "description": "Bamboo shoots, cooked, boiled, drained, without salt",
+      "kcal100": 12,
+      "note": "Pre-cooked (boiled) shoots; the raw (27) and canned (19) values are not used."
+    },
+    "Roselle leaves:raw": {
+      "sourceType": "regional_database",
+      "sourceId": "PROTA, Hibiscus sabdariffa L., Properties",
+      "sourceUrl": "https://prota.prota4u.org/protav8.asp?g=pe&p=Hibiscus+sabdariffa+L",
+      "description": "Roselle leaves, edible portion (180 kJ = 43 kcal per 100 g)",
+      "kcal100": 43
+    },
+    "Dried shrimp:dried": {
+      "sourceType": "regional_database",
+      "sourceId": "FNRI Philippine Food Composition Tables, report 4192",
+      "sourceUrl": "https://i.fnri.dost.gov.ph/fct/library/report/4192",
+      "description": "Dried shrimp",
+      "kcal100": 263,
+      "note": "Value supplied by the project owner; the FNRI page could not be fetched to confirm it."
+    },
+    "Ngapi fish paste": {
+      "sourceType": "proxy",
+      "sourceId": "FNRI Philippine Food Composition Tables, report 4332",
+      "sourceUrl": "https://i.fnri.dost.gov.ph/fct/library/report/4332",
+      "description": "Philippine fermented fish paste (proxy for ngapi)",
+      "kcal100": 110,
+      "proxy": true,
+      "grams": {
+        "tsp": 5
+      },
+      "note": "Ngapi is not in any composition table used here; Philippine fermented fish paste is the proxy. 5 g per teaspoon is an estimated conversion, not a measured weight. The FNRI page could not be fetched to confirm the value."
+    }
+  },
+  "sourceTypes": [
+    "usda",
+    "regional_database",
+    "product_label",
+    "proxy",
+    "definition"
+  ]
+}

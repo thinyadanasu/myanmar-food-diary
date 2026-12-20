@@ -1,0 +1,160 @@
+{
+  "id": "prawn-curry",
+  "categoryId": "curries",
+  "name": {
+    "en": "Prawn Curry",
+    "my": "ပုစွန်ဆီပြန်"
+  },
+  "description": {
+    "en": "Prawns in a fragrant reduced tomato and onion gravy.",
+    "my": "ပုစွန်ကို ကြက်သွန်နှင့် ခရမ်းချဉ်သီးအနှစ်တို့ဖြင့် ဆီပြန်ချက်ထားသော ဟင်း။"
+  },
+  "image": "prawn-curry.webp",
+  "prepMinutes": 15,
+  "cookMinutes": 25,
+  "servings": 4,
+  "difficulty": "easy",
+  "region": "Myanmar",
+  "tags": [
+    "prawn",
+    "seafood",
+    "curry",
+    "sipyan"
+  ],
+  "ingredients": [
+    {
+      "name": {
+        "en": "Peeled and deveined prawns",
+        "my": "ပုစွန်အသား"
+      },
+      "quantity": 500,
+      "unit": "g",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Tomatoes",
+        "my": "ခရမ်းချဉ်သီး"
+      },
+      "quantity": 250,
+      "unit": "g",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Onion",
+        "my": "ကြက်သွန်နီ"
+      },
+      "quantity": 2,
+      "unit": "pcs",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Garlic",
+        "my": "ကြက်သွန်ဖြူ"
+      },
+      "quantity": 4,
+      "unit": "cloves",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Ginger",
+        "my": "ဂျင်း"
+      },
+      "quantity": 10,
+      "unit": "g",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Turmeric powder",
+        "my": "နနွင်းမှုန့်"
+      },
+      "quantity": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": {
+        "en": "Chilli powder",
+        "my": "ငရုတ်သီးမှုန့်"
+      },
+      "quantity": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": {
+        "en": "Cooking oil",
+        "my": "ဆီ"
+      },
+      "quantity": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": {
+        "en": "Fish sauce",
+        "my": "ငံပြာရည်"
+      },
+      "quantity": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": {
+        "en": "Water",
+        "my": "ရေ"
+      },
+      "quantity": 100,
+      "unit": "ml"
+    },
+    {
+      "name": {
+        "en": "Coriander",
+        "my": "နံနံပင်"
+      },
+      "quantity": 10,
+      "unit": "g",
+      "state": "raw"
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "instruction": {
+        "en": "Clean the prawns and mix with turmeric and fish sauce. Refrigerate while preparing the sauce.",
+        "my": "ပုစွန်ကို သန့်စင်၍ နနွင်းနှင့် ငံပြာရည် နယ်ပါ။ ဟင်းအနှစ်ပြင်ဆင်နေစဉ် ရေခဲသေတ္တာထဲထားပါ။"
+      }
+    },
+    {
+      "stepNumber": 2,
+      "instruction": {
+        "en": "Pound onion, garlic and ginger. Fry in oil until aromatic.",
+        "my": "ကြက်သွန်နီ၊ ကြက်သွန်ဖြူနှင့် ဂျင်းကို ထောင်း၍ မွှေးလာအောင် ဆီသတ်ပါ။"
+      }
+    },
+    {
+      "stepNumber": 3,
+      "instruction": {
+        "en": "Add chopped tomatoes and chilli powder, then water. Cook until the tomatoes break down and the gravy thickens.",
+        "my": "ခရမ်းချဉ်သီးလှီးထားသည်နှင့် ငရုတ်သီးမှုန့်ထည့်ပြီး ရေထည့်ပါ။ ခရမ်းချဉ်သီးအနှစ်ကျ၍ ဟင်းပျစ်လာအောင်ချက်ပါ။"
+      }
+    },
+    {
+      "stepNumber": 4,
+      "instruction": {
+        "en": "Add prawns and cook gently, turning until opaque and cooked through. Finish with coriander.",
+        "my": "ပုစွန်ထည့်၍ နှစ်ဖက်လှန်ပြီး အတွင်းအထိ ကျက်သည်အထိ ချက်ပါ။ နံနံပင်အုပ်ပါ။"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "en": "Reduce the gravy before adding prawns so they do not overcook.",
+      "my": "ပုစွန်မထည့်မီ ဟင်းအနှစ်ကို ပျစ်အောင်ချက်ထားပါ။"
+    }
+  ],
+  "nutrition": {
+    "caloriesPerServing": 225,
+    "basis": "Estimated from USDA FoodData Central (SR Legacy) and other documented sources, using the recipe quantities and original serving size."
+  }
+}

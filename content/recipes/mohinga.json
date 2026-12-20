@@ -1,0 +1,216 @@
+{
+  "id": "mohinga",
+  "categoryId": "breakfast",
+  "name": {
+    "en": "Mohinga",
+    "my": "မုန့်ဟင်းခါး"
+  },
+  "description": {
+    "en": "Rice noodles in a thick, aromatic fish and lemongrass broth.",
+    "my": "ငါး၊ စပါးလင်တို့ဖြင့် ချက်ထားသော ဟင်းရည်အနှစ်နှင့် မုန့်ဖတ်ကို တွဲဖက်စားသုံးသည့် မြန်မာ့ရိုးရာအစားအစာ။"
+  },
+  "image": "mohinga.webp",
+  "prepMinutes": 25,
+  "cookMinutes": 50,
+  "servings": 4,
+  "difficulty": "medium",
+  "region": "Myanmar",
+  "tags": [
+    "fish",
+    "noodles",
+    "breakfast",
+    "traditional"
+  ],
+  "ingredients": [
+    {
+      "name": {
+        "en": "Fish fillets",
+        "my": "ငါးအသား"
+      },
+      "quantity": 400,
+      "unit": "g",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Dried rice noodles",
+        "my": "မုန့်ဖတ်ခြောက်"
+      },
+      "quantity": 320,
+      "unit": "g",
+      "state": "dried"
+    },
+    {
+      "name": {
+        "en": "Banana stem",
+        "my": "ငှက်ပျောအူ"
+      },
+      "quantity": 150,
+      "unit": "g",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Lemongrass",
+        "my": "စပါးလင်"
+      },
+      "quantity": 2,
+      "unit": "stalks",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Onion",
+        "my": "ကြက်သွန်နီ"
+      },
+      "quantity": 2,
+      "unit": "pcs",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Garlic",
+        "my": "ကြက်သွန်ဖြူ"
+      },
+      "quantity": 5,
+      "unit": "cloves",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Ginger",
+        "my": "ဂျင်း"
+      },
+      "quantity": 20,
+      "unit": "g",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Turmeric powder",
+        "my": "နနွင်းမှုန့်"
+      },
+      "quantity": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": {
+        "en": "Chickpea flour",
+        "my": "ကုလားပဲမှုန့်"
+      },
+      "quantity": 35,
+      "unit": "g"
+    },
+    {
+      "name": {
+        "en": "Toasted rice flour",
+        "my": "ဆန်လှော်မှုန့်"
+      },
+      "quantity": 25,
+      "unit": "g"
+    },
+    {
+      "name": {
+        "en": "Fish sauce",
+        "my": "ငံပြာရည်"
+      },
+      "quantity": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": {
+        "en": "Cooking oil",
+        "my": "ဆီ"
+      },
+      "quantity": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": {
+        "en": "Water",
+        "my": "ရေ"
+      },
+      "quantity": 1500,
+      "unit": "ml"
+    },
+    {
+      "name": {
+        "en": "Boiled eggs",
+        "my": "ကြက်ဥပြုတ်"
+      },
+      "quantity": 4,
+      "unit": "pcs",
+      "state": "cooked"
+    },
+    {
+      "name": {
+        "en": "Coriander",
+        "my": "နံနံပင်"
+      },
+      "quantity": 15,
+      "unit": "g",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Lime",
+        "my": "သံပရာသီး"
+      },
+      "quantity": 2,
+      "unit": "pcs",
+      "state": "raw"
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "instruction": {
+        "en": "Simmer fish with bruised lemongrass in water until cooked through. Remove fish, flake it carefully and reserve the broth.",
+        "my": "ငါးကို ထုထားသော စပါးလင်နှင့် ရေထည့်ပြုတ်ပါ။ ကျက်ပါက ငါးကိုဆယ်ပြီး အရိုးစင်အောင် နွှင်၍ ငါးပြုတ်ရည်ကို ချန်ထားပါ။"
+      }
+    },
+    {
+      "stepNumber": 2,
+      "instruction": {
+        "en": "Pound one onion, garlic and ginger. Fry in oil with turmeric until fragrant, then add the flaked fish and stir.",
+        "my": "ကြက်သွန်နီတစ်လုံး၊ ကြက်သွန်ဖြူ၊ ဂျင်းတို့ကို ထောင်းပြီး နနွင်းနှင့်အတူ ဆီသတ်ပါ။ မွှေးလာလျှင် နွှင်ထားသော ငါးထည့်မွှေပါ။"
+      }
+    },
+    {
+      "stepNumber": 3,
+      "instruction": {
+        "en": "Slice the banana stem and remaining onion; add them and the fish mixture to the broth. Simmer until tender.",
+        "my": "ငှက်ပျောအူနှင့် ကျန်ကြက်သွန်နီကို လှီးပြီး ငါးအနှစ်နှင့်အတူ ပြုတ်ရည်ထဲထည့်၍ နူးအောင်ချက်ပါ။"
+      }
+    },
+    {
+      "stepNumber": 4,
+      "instruction": {
+        "en": "Mix chickpea flour and toasted rice flour with a little cool broth, stir into the pot and simmer gently until thickened. Season with fish sauce.",
+        "my": "ပဲမှုန့်နှင့် ဆန်လှော်မှုန့်ကို အေးသောပြုတ်ရည်အနည်းငယ်နှင့် ဖျော်ပြီး ဟင်းရည်ထဲ ဖြည်းဖြည်းထည့်မွှေပါ။ ပျစ်လာလျှင် ငံပြာရည်ထည့်ပါ။"
+      }
+    },
+    {
+      "stepNumber": 5,
+      "instruction": {
+        "en": "Cook noodles according to the packet, drain and divide into bowls. Ladle over the broth and serve with egg, coriander and lime.",
+        "my": "မုန့်ဖတ်ကို အထုပ်ပါညွှန်ကြားချက်အတိုင်း ပြုတ်၍ ရေစစ်ကာ ပန်းကန်ထဲထည့်ပါ။ ဟင်းရည်ဆမ်း၍ ကြက်ဥ၊ နံနံပင်၊ သံပရာသီးတို့နှင့် တည်ခင်းပါ။"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "en": "Stir the flour slurry well before adding it to prevent lumps.",
+      "my": "အမှုန့်ဖျော်ရည်ကို မထည့်မီ အဖတ်မဖြစ်အောင် မွှေပါ။"
+    },
+    {
+      "en": "Check the flaked fish for bones before returning it to the broth.",
+      "my": "ငါးအသားကို ပြန်မထည့်မီ အရိုးကျန်မကျန် သေချာစစ်ပါ။"
+    }
+  ],
+  "featured": true,
+  "nutrition": {
+    "caloriesPerServing": 680,
+    "basis": "Estimated from USDA FoodData Central (SR Legacy) and other documented sources, using the recipe quantities and original serving size. Closest-match data used for: Toasted rice flour (Rice flour, white, unenriched). Not counted: Banana stem (No composition data; low-energy raw vegetable.); Lemongrass (Aromatic removed before serving; no per-stalk weight in USDA data.)."
+  }
+}

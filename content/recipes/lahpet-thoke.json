@@ -1,0 +1,160 @@
+{
+  "id": "lahpet-thoke",
+  "categoryId": "salads",
+  "name": {
+    "en": "Tea Leaf Salad",
+    "my": "လက်ဖက်သုပ်"
+  },
+  "description": {
+    "en": "Tangy fermented tea leaves mixed with crispy beans, fresh vegetables and lime.",
+    "my": "လက်ဖက်နှပ်၊ ပဲကြော်စုံ၊ လတ်ဆတ်သော ဟင်းသီးဟင်းရွက်တို့ကို သံပရာရည်ဖြင့် သုပ်ထားသော မြန်မာ့ရိုးရာအသုပ်။"
+  },
+  "image": "lahpet-thoke.webp",
+  "prepMinutes": 15,
+  "cookMinutes": 0,
+  "servings": 4,
+  "difficulty": "easy",
+  "region": "Myanmar",
+  "tags": [
+    "tea-leaf",
+    "salad",
+    "fermented",
+    "beans"
+  ],
+  "ingredients": [
+    {
+      "name": {
+        "en": "Ready-to-eat fermented tea leaves",
+        "my": "လက်ဖက်နှပ်"
+      },
+      "quantity": 100,
+      "unit": "g",
+      "state": "prepared"
+    },
+    {
+      "name": {
+        "en": "Fried assorted beans",
+        "my": "ပဲကြော်စုံ"
+      },
+      "quantity": 80,
+      "unit": "g",
+      "state": "prepared"
+    },
+    {
+      "name": {
+        "en": "Roasted peanuts",
+        "my": "မြေပဲလှော်"
+      },
+      "quantity": 40,
+      "unit": "g"
+    },
+    {
+      "name": {
+        "en": "Fried garlic",
+        "my": "ကြက်သွန်ဖြူကြော်"
+      },
+      "quantity": 20,
+      "unit": "g",
+      "state": "prepared"
+    },
+    {
+      "name": {
+        "en": "Cabbage",
+        "my": "ဂေါ်ဖီထုပ်"
+      },
+      "quantity": 150,
+      "unit": "g",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Tomatoes",
+        "my": "ခရမ်းချဉ်သီး"
+      },
+      "quantity": 150,
+      "unit": "g",
+      "state": "raw"
+    },
+    {
+      "name": {
+        "en": "Toasted sesame seeds",
+        "my": "နှမ်းလှော်"
+      },
+      "quantity": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": {
+        "en": "Lime juice",
+        "my": "သံပရာရည်"
+      },
+      "quantity": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": {
+        "en": "Peanut oil",
+        "my": "မြေပဲဆီ"
+      },
+      "quantity": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": {
+        "en": "Fish sauce",
+        "my": "ငံပြာရည်"
+      },
+      "quantity": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": {
+        "en": "Green chilli",
+        "my": "ငရုတ်သီးစိမ်း"
+      },
+      "quantity": 1,
+      "unit": "pcs",
+      "state": "raw"
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "instruction": {
+        "en": "Wash vegetables, shred cabbage and slice tomatoes and chilli.",
+        "my": "ဟင်းသီးဟင်းရွက်များကို ဆေးပြီး ဂေါ်ဖီထုပ်ကို ပါးပါးလှီးပါ။ ခရမ်းချဉ်သီးနှင့် ငရုတ်သီးကို လှီးပါ။"
+      }
+    },
+    {
+      "stepNumber": 2,
+      "instruction": {
+        "en": "Mix fermented tea leaves with lime juice, oil and fish sauce, adjusting for the salt already in the leaves.",
+        "my": "လက်ဖက်နှပ်ကို သံပရာရည်၊ ဆီ၊ ငံပြာရည်နှင့် ရောနယ်ပါ။ လက်ဖက်၏ အငန်အပေါ်မူတည်၍ အရသာညှိပါ။"
+      }
+    },
+    {
+      "stepNumber": 3,
+      "instruction": {
+        "en": "Arrange the vegetables, tea leaves, fried beans, peanuts, sesame and garlic on a plate.",
+        "my": "ဟင်းသီးဟင်းရွက်၊ လက်ဖက်၊ ပဲကြော်၊ မြေပဲ၊ နှမ်းနှင့် ကြက်သွန်ဖြူကြော်တို့ကို ပန်းကန်ထဲထည့်ပါ။"
+      }
+    },
+    {
+      "stepNumber": 4,
+      "instruction": {
+        "en": "Toss everything immediately before serving.",
+        "my": "စားခါနီးမှ အားလုံးကို ရောသုပ်ပါ။"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "en": "Add crunchy toppings last to keep their texture.",
+      "my": "ပဲကြော်စုံကို ကြွပ်နေစေရန် နောက်ဆုံးမှထည့်ပါ။"
+    }
+  ],
+  "nutrition": {
+    "caloriesPerServing": 270,
+    "basis": "Estimated from USDA FoodData Central (SR Legacy) and other documented sources, using the recipe quantities and original serving size. Other sources: Ready-to-eat fermented tea leaves (product_label: U Kar Ka pickled tea leaves (Rangoon Marketplace listing)); Fried assorted beans (product_label: A Yee Taung assorted fried beans (Rangoon Marketplace listing)); Fried garlic (product_label: Coles Asia Crispy Fried Garlic 110g)."
+  }
+}
